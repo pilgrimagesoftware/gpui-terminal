@@ -13,6 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   release, since two `gpui` versions in one build are incompatible.
 - `gpui-kit` 0.12 has no default GPUI engine once default features are off, so this crate now
   enables `gpui-pre` explicitly.
+- **Breaking:** the minimum supported Rust version is now 1.100 (was 1.98), which `gpui-pre`
+  0.3.15 needs for `str::trim_prefix`.
 
 ## [0.3.0] - 2026-11-25
 
