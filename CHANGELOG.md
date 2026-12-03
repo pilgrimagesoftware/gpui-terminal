@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Breaking:** built against `gpui-kit` 0.12.0 (was 0.11.0). An app must use the same `gpui-kit`
+  release, since two `gpui` versions in one build are incompatible.
+- `gpui-kit` 0.12 has no default GPUI engine once default features are off, so this crate now
+  enables `gpui-pre` explicitly.
+
 ## [0.3.0] - 2026-11-25
 
 ### Changed
