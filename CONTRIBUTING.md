@@ -8,7 +8,7 @@ release, never by tracking a branch.
 
 ## Before you start
 
-- The Rust toolchain is pinned by `rust-toolchain.toml` (1.98.0, with
+- The Rust toolchain is pinned by `rust-toolchain.toml` (1.100.1, with
   `rustfmt` and `clippy`). `rustup` picks it up automatically.
 - Formatting uses a pinned nightly `rustfmt`, named by `RUSTFMT_NIGHTLY` in the
   `Makefile`: `rustup toolchain install $(make -s print-rustfmt-nightly)
