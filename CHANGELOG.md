@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-03
+
 ### Changed
 
 - **Breaking:** built against `gpui-kit` 0.12.0 (was 0.11.0). An app must use the same `gpui-kit`
