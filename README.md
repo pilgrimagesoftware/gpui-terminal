@@ -100,10 +100,10 @@ that builds the transport, so the two are wired together at construction.
 
 ## The `gpui-kit` pin
 
-This crate pins `gpui-kit = "=0.7.0"` exactly, not a range. Two `gpui` versions
-in one build are two incompatible `Entity` types, so every consumer embedding a
-`TerminalView` in its own window must resolve the same `gpui-kit` as this
-crate. Bump this pin in lockstep with the consumers below, in the same change.
+This crate pins `gpui-kit` to one exact release (`=X.Y.Z` in `Cargo.toml`),
+not a range. Two `gpui` versions in one build are two incompatible `Entity`
+types, so every consumer embedding a `TerminalView` in its own window must
+resolve the same `gpui-kit` as this crate. Bump this pin in lockstep with the consumers below, in the same change.
 
 ## Consumers
 
